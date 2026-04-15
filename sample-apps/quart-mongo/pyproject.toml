@@ -7,7 +7,7 @@ dependencies = [
     "aikido_zen",
     "quart (>=0.20.0,<0.21.0)",
     "motor (>=3.6.1,<4.0.0)",
-    "cryptography (>=44.0.0,<45.0.0)",
+    "cryptography (>=46.0.7,<47.0.0)",
 ]
 
 [build-system]
